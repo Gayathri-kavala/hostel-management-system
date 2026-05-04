@@ -1,0 +1,38 @@
+CREATE DATABASE IF NOT EXISTS hostel_management;
+USE hostel_management;
+
+CREATE TABLE IF NOT EXISTS students (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    student_id VARCHAR(30) NOT NULL UNIQUE,
+    name VARCHAR(120) NOT NULL,
+    course VARCHAR(80) NOT NULL,
+    phone VARCHAR(20) NOT NULL,
+    room_no VARCHAR(20) NOT NULL,
+    active BOOLEAN NOT NULL DEFAULT TRUE,
+    joining_date DATE NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS employees (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    employee_id VARCHAR(30) NOT NULL UNIQUE,
+    name VARCHAR(120) NOT NULL,
+    role VARCHAR(80) NOT NULL,
+    phone VARCHAR(20) NOT NULL,
+    room_no VARCHAR(20) NOT NULL,
+    active BOOLEAN NOT NULL DEFAULT TRUE
+);
+
+CREATE TABLE IF NOT EXISTS rooms (
+    room_no VARCHAR(20) PRIMARY KEY,
+    block VARCHAR(80) NOT NULL,
+    capacity INT NOT NULL,
+    occupied INT NOT NULL DEFAULT 0
+);
+
+CREATE TABLE IF NOT EXISTS payments (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    person_id VARCHAR(30) NOT NULL,
+    bill_type VARCHAR(80) NOT NULL,
+    amount DECIMAL(10, 2) NOT NULL,
+    paid_on DATE NOT NULL
+);

@@ -1,0 +1,9 @@
+edu\university\hostel\model\Payment.class
+edu\university\hostel\ui\HostelDashboard.class
+edu\university\hostel\model\Student.class
+edu\university\hostel\service\HostelRepository.class
+edu\university\hostel\model\Employee.class
+edu\university\hostel\service\InMemoryHostelRepository.class
+edu\university\hostel\service\MySqlHostelRepository.class
+edu\university\hostel\model\Room.class
+edu\university\hostel\HostelManagementApp.class
